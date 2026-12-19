@@ -1,0 +1,11 @@
+{
+  "zh": {
+    "name": "长卷名画动画：AI 导演一镜到底",
+    "description": "让会看图的大模型当导演：读原作、编故事、逐件构图、看样片改稿，把《千里江山图》这样的长卷拍成一分钟有故事的动画。"
+  },
+  "en": {
+    "name": "Handscroll to Film, Directed by AI",
+    "description": "A vision LLM studies the original painting, writes a story, places every mountain and boat, reviews frames and directs a one-minute animated scroll."
+  },
+  "media": [{"video": "cover.mp4", "poster": "poster.jpg"}]
+}

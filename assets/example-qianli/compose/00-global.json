@@ -1,0 +1,70 @@
+{
+  "colors": {
+    "silk": [
+      236,
+      229,
+      208
+    ],
+    "water_top": [
+      216,
+      222,
+      204
+    ],
+    "water_bottom": [
+      164,
+      190,
+      177
+    ],
+    "land": [
+      184,
+      179,
+      137
+    ],
+    "sand": [
+      207,
+      192,
+      151
+    ],
+    "mist": [
+      231,
+      231,
+      212
+    ],
+    "ink": [
+      65,
+      65,
+      53
+    ]
+  },
+  "water_fade": [
+    420,
+    820
+  ],
+  "caption": {
+    "x": 325,
+    "y": 135,
+    "t0": 0.6,
+    "size": 56,
+    "step": 70,
+    "text": "千里江山",
+    "seal": "希孟"
+  },
+  "poem": {
+    "x": 8810,
+    "y": 155,
+    "t0": 49.6,
+    "size": 32,
+    "step": 40,
+    "col": 60,
+    "lines": [
+      "千峰疊翠入雲間",
+      "一水縈回繞碧山",
+      "煙樹幾家人不見",
+      "孤帆帶月過前灣"
+    ],
+    "by": "",
+    "speed": 4.0,
+    "seal": "江山"
+  },
+  "_note": "Whole-scroll settings for the worked example (A Thousand Li of Rivers and Mountains, 60 s). Text on the scroll (caption, poem, seals) is data here, in the language of the piece."
+}

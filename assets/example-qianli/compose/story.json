@@ -1,0 +1,1147 @@
+{
+ "direction": "ltr",
+ "grade": {
+  "silk": [
+   184,
+   151,
+   94
+  ],
+  "water_top": [
+   139,
+   140,
+   101
+  ],
+  "water_bottom": [
+   78,
+   91,
+   69
+  ],
+  "land": [
+   130,
+   139,
+   106
+  ],
+  "mist": [
+   195,
+   174,
+   129
+  ],
+  "sat": 1.08,
+  "contrast": 1.08
+ },
+ "camera": [
+  {
+   "t": 0,
+   "cx": 1160,
+   "cy": 735,
+   "zoom": 1.78
+  },
+  {
+   "t": 1.5,
+   "cx": 1195,
+   "cy": 728,
+   "zoom": 1.76
+  },
+  {
+   "t": 3.5,
+   "cx": 1420,
+   "cy": 655,
+   "zoom": 1.39
+  },
+  {
+   "t": 5.8,
+   "cx": 1675,
+   "cy": 588,
+   "zoom": 1.16
+  },
+  {
+   "t": 8.5,
+   "cx": 1990,
+   "cy": 554,
+   "zoom": 1.06
+  },
+  {
+   "t": 11.5,
+   "cx": 2360,
+   "cy": 560,
+   "zoom": 1.09
+  },
+  {
+   "t": 14,
+   "cx": 2680,
+   "cy": 600,
+   "zoom": 1.2
+  },
+  {
+   "t": 16.5,
+   "cx": 3010,
+   "cy": 665,
+   "zoom": 1.38
+  },
+  {
+   "t": 17.5,
+   "cx": 3120,
+   "cy": 673,
+   "zoom": 1.41
+  },
+  {
+   "t": 19,
+   "cx": 3300,
+   "cy": 648,
+   "zoom": 1.32
+  },
+  {
+   "t": 21,
+   "cx": 3560,
+   "cy": 584,
+   "zoom": 1.13
+  },
+  {
+   "t": 23,
+   "cx": 3830,
+   "cy": 555,
+   "zoom": 1.04
+  },
+  {
+   "t": 25.5,
+   "cx": 4170,
+   "cy": 595,
+   "zoom": 1.14
+  },
+  {
+   "t": 28,
+   "cx": 4570,
+   "cy": 655,
+   "zoom": 1.26
+  },
+  {
+   "t": 30,
+   "cx": 4880,
+   "cy": 708,
+   "zoom": 1.37
+  },
+  {
+   "t": 32,
+   "cx": 5150,
+   "cy": 748,
+   "zoom": 1.49
+  },
+  {
+   "t": 33.5,
+   "cx": 5290,
+   "cy": 762,
+   "zoom": 1.57
+  },
+  {
+   "t": 34.5,
+   "cx": 5360,
+   "cy": 768,
+   "zoom": 1.6
+  },
+  {
+   "t": 35.5,
+   "cx": 5410,
+   "cy": 770,
+   "zoom": 1.6
+  },
+  {
+   "t": 37,
+   "cx": 5520,
+   "cy": 779,
+   "zoom": 1.55
+  },
+  {
+   "t": 39,
+   "cx": 5700,
+   "cy": 775,
+   "zoom": 1.43
+  },
+  {
+   "t": 41,
+   "cx": 5820,
+   "cy": 665,
+   "zoom": 1.21
+  },
+  {
+   "t": 43.5,
+   "cx": 5910,
+   "cy": 565,
+   "zoom": 1.04
+  },
+  {
+   "t": 45,
+   "cx": 5950,
+   "cy": 540,
+   "zoom": 1.0
+  },
+  {
+   "t": 46.5,
+   "cx": 6000,
+   "cy": 548,
+   "zoom": 1.01
+  },
+  {
+   "t": 49,
+   "cx": 6160,
+   "cy": 605,
+   "zoom": 1.14
+  },
+  {
+   "t": 51,
+   "cx": 6340,
+   "cy": 680,
+   "zoom": 1.3
+  },
+  {
+   "t": 53,
+   "cx": 6480,
+   "cy": 748,
+   "zoom": 1.48
+  },
+  {
+   "t": 54.8,
+   "cx": 6540,
+   "cy": 790,
+   "zoom": 1.64
+  },
+  {
+   "t": 56.5,
+   "cx": 6565,
+   "cy": 810,
+   "zoom": 1.72
+  },
+  {
+   "t": 57.3,
+   "cx": 6565,
+   "cy": 810,
+   "zoom": 1.72
+  },
+  {
+   "t": 58.6,
+   "cx": 6595,
+   "cy": 750,
+   "zoom": 1.53
+  },
+  {
+   "t": 60,
+   "cx": 6595,
+   "cy": 750,
+   "zoom": 1.53
+  }
+ ],
+ "actors": [
+  {
+   "id": "hero",
+   "s": "hero_boat_pole",
+   "h": 51,
+   "motion": "boat",
+   "flip_when_left": false,
+   "poses": [
+    {
+     "t": 0,
+     "s": "hero_boat_pole"
+    },
+    {
+     "t": 55.8,
+     "s": "hero_boat_rest"
+    }
+   ],
+   "path": [
+    [
+     0,
+     1060,
+     808
+    ],
+    [
+     1.5,
+     1118,
+     811
+    ],
+    [
+     3.5,
+     1320,
+     814
+    ],
+    [
+     5.5,
+     1535,
+     817
+    ],
+    [
+     8,
+     1810,
+     820
+    ],
+    [
+     11,
+     2180,
+     832
+    ],
+    [
+     14,
+     2580,
+     838
+    ],
+    [
+     16.5,
+     2915,
+     845
+    ],
+    [
+     17.5,
+     3040,
+     849
+    ],
+    [
+     18.5,
+     3170,
+     850
+    ],
+    [
+     20.5,
+     3440,
+     861
+    ],
+    [
+     23,
+     3760,
+     871
+    ],
+    [
+     25.5,
+     4120,
+     896
+    ],
+    [
+     28,
+     4500,
+     925
+    ],
+    [
+     29.5,
+     4750,
+     910
+    ],
+    [
+     31,
+     4960,
+     885
+    ],
+    [
+     32.5,
+     5110,
+     863
+    ],
+    [
+     33.6,
+     5240,
+     865
+    ],
+    [
+     34.2,
+     5300,
+     878
+    ],
+    [
+     34.7,
+     5345,
+     890
+    ],
+    [
+     35.2,
+     5390,
+     905
+    ],
+    [
+     36,
+     5460,
+     926
+    ],
+    [
+     37.5,
+     5570,
+     950
+    ],
+    [
+     39,
+     5690,
+     970
+    ],
+    [
+     41,
+     5810,
+     982
+    ],
+    [
+     44.5,
+     5970,
+     981
+    ],
+    [
+     46.5,
+     6070,
+     978
+    ],
+    [
+     49,
+     6200,
+     973
+    ],
+    [
+     51.5,
+     6320,
+     968
+    ],
+    [
+     53.5,
+     6420,
+     960
+    ],
+    [
+     54.8,
+     6470,
+     953
+    ],
+    [
+     55.8,
+     6498,
+     948
+    ],
+    [
+     56.5,
+     6508,
+     946
+    ],
+    [
+     60,
+     6508,
+     946
+    ]
+   ]
+  },
+  {
+   "id": "porter_bridge",
+   "s": "porter_right",
+   "h": 21,
+   "motion": "walk",
+   "flip_when_left": true,
+   "path": [
+    [
+     10,
+     3170,
+     675
+    ],
+    [
+     13,
+     3200,
+     678
+    ],
+    [
+     15.5,
+     3234,
+     666
+    ],
+    [
+     17.5,
+     3259,
+     660
+    ],
+    [
+     19,
+     3276,
+     658
+    ],
+    [
+     20.5,
+     3290,
+     660
+    ],
+    [
+     23,
+     3322,
+     671
+    ],
+    [
+     25,
+     3342,
+     679
+    ],
+    [
+     27,
+     3364,
+     685
+    ]
+   ]
+  },
+  {
+   "id": "basket_villager",
+   "s": "villager_left",
+   "h": 18,
+   "motion": "walk",
+   "flip_when_left": false,
+   "path": [
+    [
+     5,
+     1930,
+     648
+    ],
+    [
+     7,
+     1908,
+     648
+    ],
+    [
+     9,
+     1885,
+     641
+    ],
+    [
+     10.5,
+     1868,
+     638
+    ],
+    [
+     15,
+     1868,
+     638
+    ]
+   ]
+  },
+  {
+   "id": "passing_boat",
+   "s": "boat_fishing_left",
+   "h": 29,
+   "motion": "boat",
+   "flip_when_left": false,
+   "path": [
+    [
+     7,
+     3570,
+     925
+    ],
+    [
+     11,
+     3370,
+     922
+    ],
+    [
+     14,
+     3200,
+     919
+    ],
+    [
+     16,
+     3080,
+     915
+    ],
+    [
+     17,
+     3015,
+     913
+    ],
+    [
+     18,
+     2950,
+     911
+    ],
+    [
+     20,
+     2820,
+     906
+    ],
+    [
+     24,
+     2570,
+     897
+    ],
+    [
+     29,
+     2300,
+     886
+    ]
+   ]
+  },
+  {
+   "id": "child_home",
+   "s": "child_wait_left",
+   "h": 28,
+   "motion": "walk",
+   "flip_when_left": false,
+   "poses": [
+    {
+     "t": 47,
+     "s": "child_wait_left"
+    },
+    {
+     "t": 50.4,
+     "s": "child_run_left"
+    },
+    {
+     "t": 55.6,
+     "s": "child_wait_left"
+    }
+   ],
+   "path": [
+    [
+     47,
+     6700,
+     902
+    ],
+    [
+     50.4,
+     6700,
+     902
+    ],
+    [
+     51.2,
+     6680,
+     903
+    ],
+    [
+     52.4,
+     6645,
+     905
+    ],
+    [
+     53.6,
+     6612,
+     906
+    ],
+    [
+     54.8,
+     6588,
+     906
+    ],
+    [
+     55.6,
+     6578,
+     906
+    ],
+    [
+     60,
+     6578,
+     906
+    ]
+   ],
+   "z": 960
+  }
+ ],
+ "flocks": [
+  {
+   "t0": 0,
+   "t1": 6.2,
+   "n": 5,
+   "size": 17,
+   "path": [
+    [
+     0,
+     760,
+     780
+    ],
+    [
+     0.8,
+     945,
+     748
+    ],
+    [
+     1.6,
+     1150,
+     682
+    ],
+    [
+     2.6,
+     1380,
+     550
+    ],
+    [
+     3.8,
+     1640,
+     405
+    ],
+    [
+     5,
+     1920,
+     289
+    ],
+    [
+     6.2,
+     2220,
+     196
+    ]
+   ]
+  },
+  {
+   "t0": 40.8,
+   "t1": 49.5,
+   "n": 7,
+   "size": 12,
+   "path": [
+    [
+     40.8,
+     5210,
+     365
+    ],
+    [
+     42,
+     5400,
+     308
+    ],
+    [
+     44,
+     5610,
+     222
+    ],
+    [
+     45.5,
+     5810,
+     153
+    ],
+    [
+     47,
+     6070,
+     165
+    ],
+    [
+     49.5,
+     6520,
+     238
+    ]
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "t0": 3.6,
+   "t1": 8.5,
+   "x": 1280,
+   "y": 225,
+   "text": "一叶归舟",
+   "size": 40
+  },
+  {
+   "t0": 57.4,
+   "t1": 60,
+   "x": 6820,
+   "y": 480,
+   "text": "归矣",
+   "size": 34
+  }
+ ],
+ "extensions": {
+  "duration": 60,
+  "output": {
+   "width": 1920,
+   "height": 1080,
+   "fps": 30
+  },
+  "camera_interpolation": {
+   "position": "pchip",
+   "zoom": "log_pchip",
+   "clamp_to_canvas": true,
+   "hold_ranges": [
+    [
+     34,
+     35.2
+    ],
+    [
+     44.5,
+     46.5
+    ],
+    [
+     58,
+     60
+    ]
+   ]
+  },
+  "actor_render": {
+   "visible_only_inside_path_time": true,
+   "height_unit": "screen_px",
+   "walk_anchor": "feet_bottom_center",
+   "boat_anchor": "waterline_center",
+   "boat_bob_amplitude_px": 0.9,
+   "boat_bob_period_s": 2.7,
+   "boat_disable_walk_bounce": true,
+   "boat_stopped_bob_amplitude_px": 0.35,
+   "boat_path_interpolation": "pchip",
+   "walk_path_interpolation": "linear",
+   "pose_transition_s": 0.12,
+   "pose_align": "matching_anchor",
+   "hero_hull_lock": true
+  },
+  "registration": {
+   "short_bridge": {
+    "id": "s1i094",
+    "deck_polyline": [
+     [
+      3200,
+      678
+     ],
+     [
+      3234,
+      666
+     ],
+     [
+      3259,
+      660
+     ],
+     [
+      3276,
+      658
+     ],
+     [
+      3290,
+      660
+     ],
+     [
+      3322,
+      671
+     ],
+     [
+      3342,
+      679
+     ]
+    ],
+    "snap_actor": "porter_bridge",
+    "max_snap_px": 8
+   },
+   "long_bridge": {
+    "id": "e4_bridge",
+    "left_abutment": [
+     5054,
+     678
+    ],
+    "right_abutment": [
+     5640,
+     786
+    ],
+    "pavilion_center": [
+     5347,
+     675
+    ],
+    "passage_waterline": [
+     5347,
+     781
+    ],
+    "target_width": 600,
+    "warp": "piecewise_affine",
+    "split_foreground": true,
+    "foreground_parts": [
+     "front_piles",
+     "pavilion_lower_shadow",
+     "front_railing"
+    ],
+    "occluded_actor": null,
+    "occlusion_time": [
+     34.15,
+     35.15
+    ],
+    "occlusion_mode": "alpha_mask"
+   },
+   "home_pier": {
+    "id": "e4_pier",
+    "shore_end": [
+     6600,
+     705
+    ],
+    "water_end": [
+     6555,
+     775
+    ],
+    "boat_waterline_center": [
+     6508,
+     800
+    ],
+    "warp": "endpoint_similarity"
+   },
+   "cascade_insets": [
+    {
+     "id": "e4_cascade_aux",
+     "parent": "s1i003",
+     "clip_to_parent_alpha": true
+    },
+    {
+     "id": "e4_cascade_main",
+     "parent": "s2i002",
+     "clip_to_parent_alpha": true
+    }
+   ]
+  },
+  "mountain_color": {
+   "preserve_luminance": true,
+   "preserve_dark_ink": true,
+   "exclude_neutral_highlights": true,
+   "color_space": "oklab",
+   "deep_azurite": [
+    36,
+    76,
+    111
+   ],
+   "azurite": [
+    53,
+    104,
+    145
+   ],
+   "malachite": [
+    89,
+    145,
+    112
+   ],
+   "light_green": [
+    139,
+    167,
+    112
+   ],
+   "ochre": [
+    156,
+    118,
+    66
+   ],
+   "ink": [
+    48,
+    43,
+    30
+   ],
+   "main_peak_id": "s2i002",
+   "regions": [
+    {
+     "u0": 0,
+     "u1": 0.28,
+     "target": "azurite",
+     "mix": 0.42
+    },
+    {
+     "u0": 0.28,
+     "u1": 0.62,
+     "target": "malachite",
+     "mix": 0.28
+    },
+    {
+     "u0": 0.62,
+     "u1": 1,
+     "target": "ochre",
+     "mix": 0.35
+    }
+   ],
+   "smooth_boundary": 0.12,
+   "main_peak_tip_target": "deep_azurite"
+  },
+  "water_ripples": {
+   "enabled": true,
+   "clip_to_water_mask": true,
+   "seed": 1113,
+   "length_px": [
+    8,
+    43
+   ],
+   "width_px": [
+    0.5,
+    0.9
+   ],
+   "opacity": [
+    0.035,
+    0.09
+   ],
+   "animated_fraction": 0.15,
+   "drift_px_per_second": [
+    1,
+    3
+   ],
+   "near_density_multiplier": 1.6
+  },
+  "boat_wake": {
+   "actors": [
+    "hero",
+    "passing_boat"
+   ],
+   "arcs_per_side": [
+    3,
+    5
+   ],
+   "length_px": [
+    45,
+    95
+   ],
+   "life_s": 3,
+   "opacity": 0.15,
+   "stop_emission_when_stationary": true,
+   "clip_to_water_mask": true
+  },
+  "waterfall_motion": [
+   {
+    "id": "e4_cascade_aux",
+    "speed_px_s": 21,
+    "opacity": 0.16,
+    "clip_to_waterfall_mask": true
+   },
+   {
+    "id": "e4_cascade_main",
+    "speed_px_s": 27,
+    "opacity": 0.19,
+    "clip_to_waterfall_mask": true
+   }
+  ],
+  "silk_texture": {
+   "strength": 0.03,
+   "world_locked": true,
+   "temporal_noise": false
+  },
+  "flock_render": {
+   "ink": [
+    54,
+    48,
+    34
+   ],
+   "wing_phase_jitter": 0.35,
+   "formation_jitter": 0.12,
+   "fade_s": 0.35,
+   "first_flock_visible_at_start": true
+  },
+  "chapter_render": {
+   "orientation": "vertical",
+   "ink": [
+    61,
+    47,
+    29
+   ],
+   "opacity": 0.84,
+   "character_interval_s": 0.38,
+   "fade_out_s": 0.65,
+   "last_chapter_hold_to_end": true
+  },
+  "audio": {
+   "integrated_lufs": -16,
+   "true_peak_dbtp": -1,
+   "music_gain_keys": [
+    [
+     0,
+     0
+    ],
+    [
+     29,
+     0
+    ],
+    [
+     33,
+     -3
+    ],
+    [
+     34,
+     -9
+    ],
+    [
+     35.2,
+     -9
+    ],
+    [
+     36.8,
+     0
+    ],
+    [
+     44.5,
+     0
+    ],
+    [
+     52,
+     -1.5
+    ],
+    [
+     57.5,
+     -3
+    ],
+    [
+     59.7,
+     -24
+    ],
+    [
+     60,
+     -60
+    ]
+   ],
+   "music_sync_points": {
+    "bridge_suspension": 34,
+    "peak_reveal": 44.5,
+    "homecoming": 56.5
+   },
+   "sfx": [
+    {
+     "t0": 0,
+     "t1": 60,
+     "s": "gentle_river_ambience",
+     "gain_db": -27
+    },
+    {
+     "t0": 0.15,
+     "t1": 2.8,
+     "s": "goose_wings_close",
+     "gain_db": -16
+    },
+    {
+     "t0": 1.1,
+     "t1": 2.4,
+     "s": "bamboo_pole_water",
+     "gain_db": -19
+    },
+    {
+     "t0": 2.2,
+     "t1": 4.3,
+     "s": "wild_geese_distant",
+     "gain_db": -23
+    },
+    {
+     "t0": 4,
+     "t1": 55.8,
+     "s": "small_boat_wake",
+     "gain_db": -29
+    },
+    {
+     "t0": 16.5,
+     "t1": 19.1,
+     "s": "wooden_oar_pass",
+     "gain_db": -22
+    },
+    {
+     "t0": 21,
+     "t1": 29.5,
+     "s": "mountain_cascade_far",
+     "gain_db": -24,
+     "fade_in_s": 2.5,
+     "fade_out_s": 2.5
+    },
+    {
+     "t0": 33.4,
+     "t1": 35.8,
+     "s": "water_under_timber_bridge",
+     "gain_db": -18
+    },
+    {
+     "t0": 39,
+     "t1": 48,
+     "s": "high_mountain_wind",
+     "gain_db": -28,
+     "fade_in_s": 3,
+     "fade_out_s": 2
+    },
+    {
+     "t0": 43,
+     "t1": 46,
+     "s": "wild_geese_distant",
+     "gain_db": -25
+    },
+    {
+     "t0": 56.5,
+     "t1": 57.5,
+     "s": "wooden_hull_soft_dock_touch",
+     "gain_db": -20
+    },
+    {
+     "t0": 57,
+     "t1": 60,
+     "s": "gentle_shore_lapping",
+     "gain_db": -22
+    }
+   ]
+  }
+ },
+ "music_file": "assets/music/take1.m4a",
+ "music_start": 136.0
+}

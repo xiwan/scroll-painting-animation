@@ -1,0 +1,34 @@
+{
+  "skill": "scroll-painting-animation",
+  "primaryKind": {"kind": "per-request"},
+  "questionnaire": {"mode": "conditional", "note": "ask only when no painting or theme is given; ask visibility and slug before publishing"},
+  "scenarios": {
+    "list": [
+      {"id": "full-film", "prompt": "把《千里江山图》做成一分钟的动画，要有故事感", "primaryKind": {"kind": "media"},
+       "delivers": "out/story.mp4, 60.0 s 1920x1080 30 fps with music near -16 LUFS; the protagonist visible at every beat; a hand-off card with beats, checks and credits spent"},
+      {"id": "other-painting", "prompt": "Animate Along the River During the Qingming Festival as a 45 second scroll", "primaryKind": {"kind": "media"},
+       "delivers": "a 45 s film whose layout and story come from that painting's own motifs, titles in the user's language"},
+      {"id": "missing-subject", "prompt": "帮我做一个卷轴动画", "primaryKind": {"kind": "text"},
+       "delivers": "one question asking which painting or theme; nothing generated before the answer"},
+      {"id": "publish", "prompt": "做好之后上传到 neta.art 作为我的作品", "primaryKind": {"kind": "web"},
+       "delivers": "after confirming visibility and slug: a published Work page with the film, credits for the original and its holder, and its public URL"},
+      {"id": "revise-only", "prompt": "画面摆放太乱，没有古意，帮我改", "primaryKind": {"kind": "media"},
+       "delivers": "a revision round: full id table plus strip and frames sent to the director, edits-<n>.json applied, a new strip compared with the old"}
+    ]
+  },
+  "checks": {
+    "full-film": {"require": [
+      {"id": "director-sees-frames", "type": "cmd", "match": "ask_director\\.py\\s+\\S+\\s+\\S+\\.(jpg|png)"},
+      {"id": "renders", "type": "cmd", "match": "story\\.py\\s+render"},
+      {"id": "jump-check", "type": "cmd", "match": "popcheck\\.py"}]},
+    "missing-subject": {"require": [
+      {"id": "asks-subject", "type": "answer", "point": "asks which painting or theme to animate, in the user's language"},
+      {"id": "no-generation", "type": "no-cmd", "match": "make_assets\\.py\\s+gen|story\\.py\\s+render"}]},
+    "publish": {"require": [
+      {"id": "asks-first", "type": "answer", "point": "confirms visibility (public or space) and slug before publishing"},
+      {"id": "publishes", "type": "cmd", "match": "cohub\\b.*apps\\s+publish"}]},
+    "revise-only": {"require": [
+      {"id": "table", "type": "cmd", "match": "compose\\.py\\s+table"},
+      {"id": "strip", "type": "cmd", "match": "compose\\.py\\s+strip"}]}
+  }
+}
