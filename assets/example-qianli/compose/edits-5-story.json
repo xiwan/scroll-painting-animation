@@ -1,0 +1,446 @@
+{
+ "edits": [
+  {
+   "op": "remove_id",
+   "ids": [
+    "s1i095"
+   ]
+  },
+  {
+   "op": "remove_id",
+   "ids": [
+    "s1b001"
+   ]
+  },
+  {
+   "op": "remove_id",
+   "ids": [
+    "s2b000"
+   ]
+  },
+  {
+   "op": "edit_id",
+   "id": "s0i002",
+   "set": {
+    "atmo": {
+     "desat": 0.13,
+     "lift": 0.04,
+     "haze": 0.1
+    }
+   }
+  },
+  {
+   "op": "edit_id",
+   "id": "s0i013",
+   "set": {
+    "atmo": {
+     "desat": 0.08,
+     "lift": 0.025,
+     "haze": 0.06
+    }
+   }
+  },
+  {
+   "op": "edit_id",
+   "id": "s0i000",
+   "set": {
+    "atmo": {
+     "desat": 0.38,
+     "lift": 0.12,
+     "haze": 0.3
+    }
+   }
+  },
+  {
+   "op": "edit_id",
+   "id": "s1i001",
+   "set": {
+    "atmo": {
+     "desat": 0.13,
+     "lift": 0.04,
+     "haze": 0.1
+    }
+   }
+  },
+  {
+   "op": "edit_id",
+   "id": "s1i000",
+   "set": {
+    "atmo": {
+     "desat": 0.35,
+     "lift": 0.11,
+     "haze": 0.28
+    }
+   }
+  },
+  {
+   "op": "edit_id",
+   "id": "s1i002",
+   "set": {
+    "atmo": {
+     "desat": 0.1,
+     "lift": 0.035,
+     "haze": 0.08
+    }
+   }
+  },
+  {
+   "op": "edit_id",
+   "id": "s1i003",
+   "set": {
+    "atmo": {
+     "desat": 0.04,
+     "lift": 0.015,
+     "haze": 0.03
+    }
+   }
+  },
+  {
+   "op": "edit_id",
+   "id": "s1i004",
+   "set": {
+    "atmo": {
+     "desat": 0.035,
+     "lift": 0.012,
+     "haze": 0.025
+    }
+   }
+  },
+  {
+   "op": "edit_id",
+   "id": "s2i004",
+   "set": {
+    "atmo": {
+     "desat": 0.05,
+     "lift": 0.015,
+     "haze": 0.035
+    }
+   }
+  },
+  {
+   "op": "edit_id",
+   "id": "s2i000",
+   "set": {
+    "atmo": {
+     "desat": 0.29,
+     "lift": 0.09,
+     "haze": 0.22
+    }
+   }
+  },
+  {
+   "op": "edit_id",
+   "id": "s2i002",
+   "set": {
+    "atmo": {
+     "desat": 0.015,
+     "lift": 0.008,
+     "haze": 0.018
+    }
+   }
+  },
+  {
+   "op": "edit_id",
+   "id": "s2i003",
+   "set": {
+    "atmo": {
+     "desat": 0.075,
+     "lift": 0.025,
+     "haze": 0.055
+    }
+   }
+  },
+  {
+   "op": "edit_id",
+   "id": "s3i002",
+   "set": {
+    "atmo": {
+     "desat": 0.14,
+     "lift": 0.04,
+     "haze": 0.1
+    }
+   }
+  },
+  {
+   "op": "edit_id",
+   "id": "s3i003",
+   "set": {
+    "atmo": {
+     "desat": 0.11,
+     "lift": 0.035,
+     "haze": 0.08
+    }
+   }
+  },
+  {
+   "op": "edit_id",
+   "id": "s3i004",
+   "set": {
+    "atmo": {
+     "desat": 0.16,
+     "lift": 0.05,
+     "haze": 0.12
+    }
+   }
+  },
+  {
+   "op": "edit_id",
+   "id": "s3i001",
+   "set": {
+    "atmo": {
+     "desat": 0.38,
+     "lift": 0.12,
+     "haze": 0.3
+    }
+   }
+  },
+  {
+   "op": "edit_id",
+   "id": "e2m014",
+   "set": {
+    "a": 0.31
+   }
+  },
+  {
+   "op": "edit_id",
+   "id": "e2m017",
+   "set": {
+    "a": 0.29
+   }
+  },
+  {
+   "op": "edit_id",
+   "id": "e2m019",
+   "set": {
+    "a": 0.21
+   }
+  },
+  {
+   "op": "edit_id",
+   "id": "e3m010",
+   "set": {
+    "a": 0.23
+   }
+  },
+  {
+   "op": "edit_id",
+   "id": "e3m011",
+   "set": {
+    "a": 0.21
+   }
+  },
+  {
+   "op": "edit_id",
+   "id": "e3m012",
+   "set": {
+    "a": 0.16
+   }
+  },
+  {
+   "op": "edit_id",
+   "id": "e3m013",
+   "set": {
+    "a": 0.14
+   }
+  },
+  {
+   "op": "add",
+   "item": {
+    "s": "shoal_reeds",
+    "x": 945,
+    "y": 592,
+    "h": 25,
+    "z": 140,
+    "_id": "e4_shoal_open"
+   }
+  },
+  {
+   "op": "add",
+   "item": {
+    "s": "grove_sparse",
+    "x": 1430,
+    "y": 558,
+    "h": 48,
+    "z": 365,
+    "_id": "e4_grove_open"
+   }
+  },
+  {
+   "op": "add",
+   "item": {
+    "s": "grove_sparse",
+    "x": 2435,
+    "y": 603,
+    "h": 54,
+    "z": 505,
+    "_id": "e4_grove_mid"
+   }
+  },
+  {
+   "op": "add",
+   "item": {
+    "s": "shoal_reeds",
+    "x": 2670,
+    "y": 718,
+    "h": 17,
+    "z": 540,
+    "_id": "e4_shoal_mid"
+   }
+  },
+  {
+   "op": "add",
+   "item": {
+    "s": "hamlet_high",
+    "x": 3655,
+    "y": 485,
+    "h": 38,
+    "z": 285,
+    "_id": "e4_hamlet_aux"
+   }
+  },
+  {
+   "op": "add",
+   "item": {
+    "s": "gallery_cliff",
+    "x": 3845,
+    "y": 556,
+    "h": 43,
+    "z": 350,
+    "_id": "e4_gallery_aux"
+   }
+  },
+  {
+   "op": "add",
+   "item": {
+    "s": "cascade_cliff",
+    "x": 4070,
+    "y": 665,
+    "h": 137,
+    "z": 435,
+    "_id": "e4_cascade_aux"
+   }
+  },
+  {
+   "op": "add",
+   "item": {
+    "s": "grove_sparse",
+    "x": 4910,
+    "y": 681,
+    "h": 51,
+    "z": 570,
+    "_id": "e4_grove_bridge_left"
+   }
+  },
+  {
+   "op": "add",
+   "item": {
+    "s": "bridge_pavilion_long",
+    "x": 5347,
+    "y": 805,
+    "h": 145,
+    "z": 690,
+    "_id": "e4_bridge",
+    "w": 600
+   }
+  },
+  {
+   "op": "add",
+   "item": {
+    "s": "grove_sparse",
+    "x": 5748,
+    "y": 742,
+    "h": 42,
+    "z": 580,
+    "_id": "e4_grove_bridge_right"
+   }
+  },
+  {
+   "op": "add",
+   "item": {
+    "s": "cascade_cliff",
+    "x": 5860,
+    "y": 715,
+    "h": 247,
+    "z": 385,
+    "_id": "e4_cascade_main"
+   }
+  },
+  {
+   "op": "add",
+   "item": {
+    "s": "gallery_cliff",
+    "x": 6025,
+    "y": 635,
+    "h": 55,
+    "z": 405,
+    "_id": "e4_gallery_main"
+   }
+  },
+  {
+   "op": "add",
+   "item": {
+    "s": "hamlet_high",
+    "x": 6140,
+    "y": 494,
+    "h": 39,
+    "z": 370,
+    "_id": "e4_hamlet_main"
+   }
+  },
+  {
+   "op": "add",
+   "item": {
+    "s": "grove_sparse",
+    "x": 6705,
+    "y": 651,
+    "h": 55,
+    "z": 465,
+    "_id": "e4_grove_home"
+   }
+  },
+  {
+   "op": "add",
+   "item": {
+    "s": "pier_timber_diag",
+    "x": 6577,
+    "y": 775,
+    "h": 70,
+    "z": 735,
+    "_id": "e4_pier"
+   }
+  },
+  {
+   "op": "add",
+   "item": {
+    "s": "bld_waterside_fishing_house",
+    "x": 6736,
+    "y": 662,
+    "h": 29,
+    "z": 490,
+    "_id": "e4_home_house"
+   }
+  },
+  {
+   "op": "add",
+   "item": {
+    "s": "shoal_reeds",
+    "x": 6995,
+    "y": 742,
+    "h": 16,
+    "z": 555,
+    "_id": "e4_home_reeds"
+   }
+  },
+  {
+   "op": "add",
+   "item": {
+    "s": "shoal_reeds",
+    "x": 7840,
+    "y": 626,
+    "h": 22,
+    "z": 155,
+    "_id": "e4_far_shoal"
+   }
+  }
+ ]
+}
